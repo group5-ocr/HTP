@@ -1,0 +1,11 @@
+version: 1
+observations:
+  - when: "root_present == true"
+    say: "뿌리를 그렸네, {name}. 뿌리를 그리고 싶었던 이유가 있었을까?"
+  - when: "branch_count_bucket == '3-6'"
+    say: "가지가 여러 방향으로 퍼졌어. {name}이 생각하는 이 나무는 어떤 모습일까?"
+  - when: "flora_fauna_total_count >= 1"
+    say: "열매/동물도 보이네. 가장 마음에 드는 건 뭐야?"
+
+cautions:
+  - "관찰은 가설일 뿐이에요."

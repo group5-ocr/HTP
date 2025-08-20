@@ -1,0 +1,12 @@
+version: 1
+observations:
+  - when: "door_size_bucket == 'large'"
+    say: "문이 크게 그려졌네, {name}. 이 문을 그리고 싶었던 이유가 있을까?"
+  - when: "window_count >= 2"
+    say: "창문이 {window_count}개나 보여. 밖을 보는 느낌이 들었을까, {name}?"
+  - when: "fence_present == true"
+    say: "울타리도 그렸구나. {name}은 울타리가 있으면 어떤 느낌이 들어?"
+
+cautions:
+  - "이 대화는 관찰 기반의 놀이형 대화예요. 진단이 아니에요."
+  - "필요하면 믿을 만한 어른과 함께 이야기해요."

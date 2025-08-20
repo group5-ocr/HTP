@@ -1,0 +1,11 @@
+version: 1
+observations:
+  - when: "head_or_face_present == true"
+    say: "얼굴을 그렸구나, {name}. 표정에 담긴 느낌은 뭐였을까?"
+  - when: "hand_or_arm_present == false"
+    say: "손/팔은 보이지 않네. 일부러 생략했을까?"
+  - when: "buttons_or_pockets_present == true"
+    say: "옷에 단추나 주머니도 그렸어. 그런 디테일이 마음에 들었어?"
+
+cautions:
+  - "이야기는 진단이 아니라 관찰이에요."

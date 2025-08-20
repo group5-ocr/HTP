@@ -1,0 +1,32 @@
+backend: "fake"
+model_path: "unused"
+scene_type: "HTP_separate"
+score_thresh:
+  house: 0.45
+  tree: 0.50
+  person: 0.45
+  window: 0.60
+  door: 0.60
+nms:
+  iou_thresh: 0.60
+class_map:
+  house: 0
+  tree: 1
+  person: 2
+  window: 10
+  door: 11
+  fence: 12
+  path: 13
+  chimney: 14
+  smoke: 15
+label_normalize: # 모델 라벨 ↔ 표준 라벨 맵(필요시 보강)
+  집: house
+  나무: tree
+  사람: person
+  남자: person
+  여자: person
+  창문: window
+  문: door
+  울타리: fence
+  굴뚝: chimney
+  연기: smoke
