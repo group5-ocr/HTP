@@ -13,23 +13,29 @@ htp-app/
 │  ├─ nodes/                      # 노드별 로직
 │  │  ├─ ask.py                   # 다음 질문 생성(우리 10턴 로직 래핑)
 │  │  ├─ guard.py                 # 안전 스캔/플래그
-│  │  └─ wait_user.py             # interrupt 지점
+│  │  ├─ retrieve_rules.py        
+│  │  ├─ wait_user.py             # interrupt 지점
 │  └─ app.py                      # 그래프 컴파일(app = graph.compile(...))
 ├─ services/
 │  └─ detector/
 │     ├─ detector_service.py      # YOLO 추론 HTTP 서비스(FastAPI)
+│     ├─ backends.py
 │     └─ weights/
 │        └─ 2025-08-17-top_best.pt
 ├─ modules/
 │  ├─ htp_preprocess.py           # 전처리(이미 제공 코드)
 │  ├─ conversation_engine.py      # 10턴 상태머신(이미 제공 코드)
+│  ├─ rules_loader.py
 │  └─ report.py                   # 보고서 JSON/Markdown 빌더
 ├─ configs/
-│  ├─ .env.example                # 환경변수 샘플
-│  └─ settings.toml
+│  ├─ rules/
+│  │  ├─ house.yaml
+│  │  ├─ tree.yaml
+│  │  └─ person.yaml
+│  ├─ llm.yaml
+│  └─ detector.yaml
 ├─ data/
-│  └─ samples/
-│     └─ sample_house.json
+│  
 ├─ tests/
 │  └─ test_preprocess.py
 ├─ requirements.txt               # 또는 pyproject.toml
